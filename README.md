@@ -5,6 +5,18 @@ DirectX 12 で **法線マッピング (Normal Mapping)** を行うサンプル�
 
 テクスチャ (アルベド・法線マップ) は起動時にプログラムで生成するため、外部の画像ファイルやライブラリは不要です。
 
+## スクリーンショット
+
+| 法線マップ ON | 法線マップ OFF (頂点法線のみ) |
+| :---: | :---: |
+| ![法線マップ ON](docs/normal_map_on.png) | ![法線マップ OFF](docs/normal_map_off.png) |
+| 目地の溝やレンガの縁に陰影がつき、凹凸が感じられる | 同じテクスチャでも表面は平らに見える |
+
+| 強度 2.0 (`↑` キー) | ワールド法線の可視化 (`3` キー) |
+| :---: | :---: |
+| ![法線の強度 2.0](docs/normal_map_strength2.png) | ![ワールド法線の可視化](docs/normals_view.png) |
+| 法線マップの XY を 2 倍にして凹凸を強調 | レンガの縁で法線が傾き、色が変わる |
+
 ## 動作環境
 
 | 項目 | 内容 |
@@ -100,6 +112,7 @@ n = normalize(-dh/du * k, -dh/dv * k, 1)
 
 ```
 DX12_NormalMapping.sln
+docs/                            README 用スクリーンショット
 DX12_NormalMapping/
 ├── DX12_NormalMapping.vcxproj
 ├── DX12_NormalMapping.vcxproj.filters
